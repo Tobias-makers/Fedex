@@ -1693,5 +1693,10 @@
     "ts": "2026-12-11T07:55",
     "price": 13926.99,
     "ship_date": "fredag 11 december 2026"
+  },
+  {
+    "ts": "2026-12-12T07:54",
+    "price": 17413.13,
+    "ship_date": "måndag 14 december 2026"
   }
 ]
